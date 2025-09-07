@@ -1,0 +1,198 @@
+:root {
+ --primary: #01060c;
+  --accent: #2222e6;
+  --light: #5eaad3;
+  --dark: #222;
+}
+
+* {
+   margin: 0; 
+   padding: 0; 
+   box-sizing: border-box;
+   }
+
+body {
+  font-family:'Times New Roman', Times, serif, sans-serif;
+  line-height: 1.6;
+  background: var(--light);
+  color: var(--dark);
+  
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;  
+  gap: 15px;
+}
+
+.social-icons a {
+  font-size: 20px;      
+  line-height: 1;        
+  display: flex;
+  align-items: center;   
+}
+
+.social-icons a .fa-linkedin {
+  color: #0A66C2;   
+}
+
+.social-icons a .fa-linkedin:hover {
+  transform: scale(1.2);
+}
+
+header {
+  position: fixed; top: 0; width: 100%;
+  background: var(--primary);
+  padding: 15px 40px;
+  display: flex; justify-content: space-between;
+  align-items: center; z-index: 100;
+}
+header .logo { 
+  color: #fff;
+   font-size: 1.5em; 
+   font-weight: bold;
+   }
+nav ul {
+   display: flex; 
+   list-style: none;
+    gap: 20px; 
+  }
+nav a { 
+  color: #fff;
+   text-decoration: none; 
+   transition: color 0.3s;
+   }
+nav a:hover { 
+  color: var(--accent);
+ }
+
+
+.section {
+   padding: 100px 20px;
+   min-height: 60vh;
+   }
+.section h2 { 
+  text-align: center;
+   margin-bottom: 30px; 
+   color:whitesmoke; 
+  }
+
+
+.hero {
+  height: 100vh; background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; font-size:55px;
+}
+
+.hero span {
+  color: #fff; 
+  font-weight: bold;
+   font-size: larger; 
+  }
+.download-social{ 
+  display: flex; 
+  align-items: center;
+}
+.btn{ 
+  font-size:large;
+   display:inline-block;
+    padding: 10px 30px;
+     background: #ccc; 
+     border: 2px solid #fff; 
+     border-radius: 40px; 
+     box-shadow: 0 0 10px #fff;
+    }
+
+
+.about-grid {
+  background-image:url("portfolio.jpg");
+}
+.about-grid {
+   display: flex;
+    gap: 20px; 
+    align-items: center; 
+    justify-content: center; 
+  }
+.about-grid img {
+   width:250px;
+    height:250px; 
+    border: 100%; 
+  }
+.about-grid p { 
+  font-size:larger;
+   font-style: bold;
+    color: #01060c;
+     background-color:whitesmoke;
+    }
+
+
+
+.skills-grid{
+  background-image:url("portfolio.jpg");
+}
+.skills-grid {
+   display: flex;
+    gap: 15px;
+     flex-wrap: wrap;
+      justify-content: center; 
+    }
+.skill-card { 
+  background: #fff;
+   padding: 15px 25px; 
+   border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+  transition: 0.3s;
+ }
+  .skill-card h2{
+    color:#01060c;
+  }
+  .skill-card img{
+    align-content: center;
+  }
+.skill-card:hover { 
+  background: var(--accent);
+   color: #fff; 
+  }
+
+
+.exp-card { background: #fff; margin: 10px auto; padding: 20px; max-width: 600px; border-radius: 8px; box-shadow: 0 3px 6px rgba(244, 244, 244, 0.934); }
+.exp-card{ background-image:url("portfolio.jpg");}
+.exp-card img{width:100px; height:100px;align-items: end;}
+
+.exp-card{font-family: 'Times New Roman', Times, serif; color:aliceblue;}
+
+
+
+.projects-grid{background-image: url("portfolio.jpg");}
+.projects-grid { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.project-card { background: #fff; padding: 20px; border-radius: 8px; width: 250px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: 0.3s; }
+.project-card:hover { background: var(--primary); color: #fff; }
+
+
+.contact{background-image:url("portfolio.jpg");}
+.contact{
+  color:whitesmoke;
+}
+.contact form { max-width: 400px; 
+  margin: 20px auto;
+   display: flex; 
+   flex-direction: column; 
+   gap: 10px; 
+  }
+.contact input, .contact textarea { padding: 10px;
+   border: 1px solid #ccc; 
+   border-radius: 5px; 
+  }
+.contact button {
+   background: var(--accent); 
+   color: #fff;
+    border: none;
+     padding: 10px; 
+     cursor: pointer;
+      border-radius: 5px; 
+    }
+.contact button:hover { 
+  background: var(--primary);
+ }
+
+footer { background: var(--primary); color: #fff; text-align: center; padding: 15px; margin-top: 30px; }
